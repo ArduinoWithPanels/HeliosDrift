@@ -1,0 +1,6 @@
+{
+  "name": "Helios Drift",
+  "description": "Open-world 6 degrees of freedom subterranean cavern shooter inspired by late-90s Descent, featuring modern PBR lighting and zero-G combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

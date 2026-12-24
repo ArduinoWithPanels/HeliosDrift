@@ -1,0 +1,9 @@
+services:
+  helios-drift:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: helios-drift
+    ports:
+      - "3050:3050"
+    restart: unless-stopped
